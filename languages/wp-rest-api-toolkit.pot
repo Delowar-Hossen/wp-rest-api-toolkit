@@ -1,0 +1,2524 @@
+# Copyright (C) 2026 WP REST API Toolkit Contributors
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP REST API Toolkit 1.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10 09:57+0000\n"
+"X-Domain: wp-rest-api-toolkit\n"
+
+#: wp-rest-api-toolkit.php:40
+#, php-format
+msgid "WP REST API Toolkit requires PHP %1$s or newer. You are running %2$s."
+msgstr ""
+
+#: templates/components/range-filter.php:11
+msgid "Date range"
+msgstr ""
+
+#: templates/components/range-filter.php:12 templates/admin/settings.php:58
+msgid "Today"
+msgstr ""
+
+#: templates/components/range-filter.php:13
+msgid "7 days"
+msgstr ""
+
+#: templates/components/range-filter.php:14
+msgid "30 days"
+msgstr ""
+
+#: templates/components/range-filter.php:15 templates/admin/settings.php:74
+msgid "Custom"
+msgstr ""
+
+#: templates/components/range-filter.php:18 templates/admin/logs.php:32
+msgid "From"
+msgstr ""
+
+#: templates/components/range-filter.php:21 templates/admin/logs.php:33
+msgid "To"
+msgstr ""
+
+#: templates/components/range-filter.php:23
+msgid "Apply"
+msgstr ""
+
+#: templates/components/range-filter.php:25
+msgid "Times in UTC"
+msgstr ""
+
+#: templates/components/layout-end.php:18 includes/Admin/class-assets.php:128
+msgid "Close"
+msgstr ""
+
+#: templates/components/layout-start.php:16
+msgid "REST API Toolkit navigation"
+msgstr ""
+
+#: templates/components/layout-start.php:20 includes/Admin/class-menu.php:71 includes/Admin/class-menu.php:72
+msgid "REST API Toolkit"
+msgstr ""
+
+#: templates/components/layout-start.php:45
+msgid "Open REST index"
+msgstr ""
+
+#: templates/admin/authentication.php:11
+msgid "Authentication status"
+msgstr ""
+
+#: templates/admin/authentication.php:18 includes/Modules/class-auth-manager.php:785
+msgid "Toolkit API keys"
+msgstr ""
+
+#: templates/admin/authentication.php:19
+msgid "Keys act as the selected WordPress user, limited by scope and namespaces. Send as \"Authorization: Bearer <key>\" or \"X-WPRAT-Key: <key>\". Only a keyed hash is stored; the key is shown once."
+msgstr ""
+
+#: templates/admin/authentication.php:21
+msgid "New API key"
+msgstr ""
+
+#: templates/admin/authentication.php:29
+msgid "Your Application Passwords"
+msgstr ""
+
+#: templates/admin/authentication.php:30
+msgid "Managed by WordPress core (the same list as on your profile page). Use HTTP Basic auth with your username and the application password."
+msgstr ""
+
+#: templates/admin/authentication.php:32
+msgid "New application password"
+msgstr ""
+
+#: templates/admin/authentication.php:40
+msgid "JWT authentication (for mobile and headless apps)"
+msgstr ""
+
+#: templates/admin/authentication.php:41
+msgid "Apps log in once with a username and password and receive a short-lived access token plus a refresh token. Tokens are signed with a secret stored on this site; refresh tokens are stored only as a hash and rotate on every use."
+msgstr ""
+
+#: templates/admin/authentication.php:47
+msgid "Enable JWT endpoints"
+msgstr ""
+
+#: templates/admin/authentication.php:49
+msgid "Access token lifetime"
+msgstr ""
+
+#: templates/admin/authentication.php:51
+msgid "Refresh token lifetime"
+msgstr ""
+
+#: templates/admin/authentication.php:55
+msgid "Save JWT settings"
+msgstr ""
+
+#: templates/admin/authentication.php:56
+msgid "Rotate secret (log out all apps)"
+msgstr ""
+
+#: templates/admin/authentication.php:61
+msgid "Active app sessions"
+msgstr ""
+
+#: templates/admin/authentication.php:66
+msgid "Cookie authentication"
+msgstr ""
+
+#: templates/admin/authentication.php:67
+msgid "JavaScript running in wp-admin or on the front end can call the REST API as the logged-in user by sending the REST nonce:"
+msgstr ""
+
+#: templates/admin/authentication.php:71
+msgid "Enqueue the \"wp-api\" script (or create a nonce with wp_create_nonce( 'wp_rest' )) to get these values. Without the nonce, WordPress treats cookie requests as anonymous to prevent CSRF."
+msgstr ""
+
+#: templates/admin/settings.php:16
+msgid "Monitoring"
+msgstr ""
+
+#: templates/admin/settings.php:18
+msgid "API activity logging"
+msgstr ""
+
+#: templates/admin/settings.php:19
+msgid "Stores method, route, status, duration, size, user ID and error message for each REST request. No bodies, headers or credentials."
+msgstr ""
+
+#: templates/admin/settings.php:22
+#, php-format
+msgid "Sample rate for successful requests (%)"
+msgstr ""
+
+#: templates/admin/settings.php:24
+msgid "Lower this on busy sites to reduce database writes. Errors (4xx/5xx) are always logged."
+msgstr ""
+
+#: templates/admin/settings.php:27
+msgid "Excluded route prefixes (one per line)"
+msgstr ""
+
+#: templates/admin/settings.php:31
+msgid "Request inspection (redacted headers & parameters)"
+msgstr ""
+
+#: templates/admin/settings.php:34
+msgid "Capture request/response bodies during inspection"
+msgstr ""
+
+#: templates/admin/settings.php:35
+msgid "Maximum stored body size (bytes)"
+msgstr ""
+
+#: templates/admin/settings.php:39
+msgid "Performance monitoring (timings and payload size)"
+msgstr ""
+
+#: templates/admin/settings.php:40
+msgid "Slow request threshold (ms)"
+msgstr ""
+
+#: templates/admin/settings.php:44
+msgid "Query details (database queries and memory per request)"
+msgstr ""
+
+#: templates/admin/settings.php:45
+msgid "Helps find endpoints that run too many database queries. Adds a tiny overhead; turn it off when you are done investigating."
+msgstr ""
+
+#: templates/admin/settings.php:48
+msgid "Publish the OpenAPI spec at /wp-json/wprat/v1/openapi"
+msgstr ""
+
+#: templates/admin/settings.php:51
+msgid "Security monitoring"
+msgstr ""
+
+#: templates/admin/settings.php:52
+msgid "Failed requests from one client before a \"repeated failures\" alert (per 15 minutes)"
+msgstr ""
+
+#: templates/admin/settings.php:56
+msgid "Default dashboard range"
+msgstr ""
+
+#: templates/admin/settings.php:59
+msgid "Last 7 days"
+msgstr ""
+
+#: templates/admin/settings.php:60
+msgid "Last 30 days"
+msgstr ""
+
+#: templates/admin/settings.php:66
+msgid "Retention & privacy"
+msgstr ""
+
+#: templates/admin/settings.php:68
+msgid "Keep logs, inspections and security events for"
+msgstr ""
+
+#: templates/admin/settings.php:72
+#, php-format
+msgid "%s days"
+msgstr ""
+
+#: templates/admin/settings.php:76
+msgid "Custom retention days"
+msgstr ""
+
+#: templates/admin/settings.php:77
+msgid "Old records are deleted daily by WP-Cron."
+msgstr ""
+
+#: templates/admin/settings.php:80
+msgid "Redacted field names (one per line)"
+msgstr ""
+
+#: templates/admin/settings.php:82
+msgid "Any header, parameter or JSON key containing one of these words is masked. The built-in list can be extended but not reduced. Personal fields (email, phone, address, names) are always masked as well."
+msgstr ""
+
+#: templates/admin/settings.php:85
+msgid "Delete all toolkit data when the plugin is uninstalled"
+msgstr ""
+
+#: templates/admin/settings.php:86
+msgid "Off by default. Deactivating never deletes data."
+msgstr ""
+
+#: templates/admin/settings.php:91
+msgid "Request tester & external APIs"
+msgstr ""
+
+#: templates/admin/settings.php:93
+msgid "External API testing policy"
+msgstr ""
+
+#: templates/admin/settings.php:95
+msgid "Disabled — only this site (recommended)"
+msgstr ""
+
+#: templates/admin/settings.php:96
+msgid "Allowlisted hosts only"
+msgstr ""
+
+#: templates/admin/settings.php:97
+msgid "Any public host"
+msgstr ""
+
+#: templates/admin/settings.php:99
+msgid "Private, loopback, link-local, CGNAT, reserved and cloud metadata addresses are always blocked, every redirect is re-validated, DNS is pinned and TLS certificates are always verified."
+msgstr ""
+
+#: templates/admin/settings.php:102
+msgid "Allowed hosts (one per line, *.example.com allowed)"
+msgstr ""
+
+#: templates/admin/settings.php:106
+msgid "Allow plain HTTP for external hosts"
+msgstr ""
+
+#: templates/admin/settings.php:109
+msgid "Timeout (s)"
+msgstr ""
+
+#: templates/admin/settings.php:110
+msgid "Max response (bytes)"
+msgstr ""
+
+#: templates/admin/settings.php:111
+msgid "Tester requests / minute"
+msgstr ""
+
+#: templates/admin/settings.php:112
+msgid "Failed API key attempts / 15 min / IP"
+msgstr ""
+
+#: templates/admin/settings.php:117
+msgid "Save settings"
+msgstr ""
+
+#: templates/admin/settings.php:118
+msgid "Export"
+msgstr ""
+
+#: templates/admin/settings.php:119 templates/admin/request-tester.php:19
+msgid "Import"
+msgstr ""
+
+#: templates/admin/settings.php:121
+msgid "Reset to defaults"
+msgstr ""
+
+#: templates/admin/settings.php:126
+msgid "Data cleanup"
+msgstr ""
+
+#: templates/admin/settings.php:128
+msgid "Run retention cleanup now"
+msgstr ""
+
+#: templates/admin/settings.php:129
+msgid "Delete all logs"
+msgstr ""
+
+#: templates/admin/settings.php:130
+msgid "Delete all inspections"
+msgstr ""
+
+#: templates/admin/settings.php:131
+msgid "Delete security events"
+msgstr ""
+
+#: templates/admin/settings.php:132
+msgid "Delete all saved requests"
+msgstr ""
+
+#: templates/admin/settings.php:137
+#, php-format
+msgid "Last automatic cleanup: %s"
+msgstr ""
+
+#: templates/admin/headless.php:12
+msgid "CORS"
+msgstr ""
+
+#: templates/admin/headless.php:13
+msgid "Allow your React, Next.js, Vue or mobile web app on another domain to call this site's REST API from the browser."
+msgstr ""
+
+#: templates/admin/headless.php:14
+msgid "Manage CORS headers"
+msgstr ""
+
+#: templates/admin/headless.php:16
+msgid "Allowed origins, one per line"
+msgstr ""
+
+#: templates/admin/headless.php:19
+msgid "Allowed methods"
+msgstr ""
+
+#: templates/admin/headless.php:20
+msgid "Allowed request headers"
+msgstr ""
+
+#: templates/admin/headless.php:22
+msgid "Allow credentials (cookies)"
+msgstr ""
+
+#: templates/admin/headless.php:23
+msgid "Preflight cache (s)"
+msgstr ""
+
+#: templates/admin/headless.php:27
+msgid "CORS checker"
+msgstr ""
+
+#: templates/admin/headless.php:28
+msgid "Explains whether a browser request from your app would be allowed — and exactly what to change if not."
+msgstr ""
+
+#: templates/admin/headless.php:29
+msgid "Your app origin"
+msgstr ""
+
+#: templates/admin/headless.php:33
+msgid "with cookies"
+msgstr ""
+
+#: templates/admin/headless.php:34
+msgid "Check"
+msgstr ""
+
+#: templates/admin/headless.php:40
+msgid "Content types in the REST API"
+msgstr ""
+
+#: templates/admin/headless.php:41
+msgid "Expose custom post types and taxonomies that their plugin hides from the REST API, and choose their URL. Only published content is ever visible to visitors."
+msgstr ""
+
+#: templates/admin/headless.php:46
+msgid "Custom fields in responses"
+msgstr ""
+
+#: templates/admin/headless.php:49
+msgid "Add post meta fields to REST responses (read-only). Protected fields and anything that looks like a password, key or token can never be added."
+msgstr ""
+
+#: templates/admin/headless.php:53
+msgid "Save headless settings"
+msgstr ""
+
+#: templates/admin/dashboard.php:12 templates/admin/inspector.php:33 templates/admin/endpoints.php:29
+msgid "Refresh"
+msgstr ""
+
+#: templates/admin/dashboard.php:17
+msgid "No API traffic recorded yet"
+msgstr ""
+
+#: templates/admin/dashboard.php:18
+msgid "Statistics appear as soon as REST API requests hit this site. Send your first request from the Request Tester."
+msgstr ""
+
+#: templates/admin/dashboard.php:19
+msgid "Open Request Tester"
+msgstr ""
+
+#: templates/admin/dashboard.php:27
+msgid "Request activity"
+msgstr ""
+
+#: templates/admin/dashboard.php:31
+msgid "Success vs failure"
+msgstr ""
+
+#: templates/admin/dashboard.php:38 templates/admin/performance.php:17
+msgid "Response time trend"
+msgstr ""
+
+#: templates/admin/dashboard.php:38
+msgid "average ms"
+msgstr ""
+
+#: templates/admin/dashboard.php:42
+msgid "HTTP status distribution"
+msgstr ""
+
+#: templates/admin/dashboard.php:49
+msgid "Most used endpoints"
+msgstr ""
+
+#: templates/admin/dashboard.php:53
+msgid "Recent errors"
+msgstr ""
+
+#: templates/admin/dashboard.php:53
+msgid "View all"
+msgstr ""
+
+#: templates/admin/dashboard.php:59
+msgid "Recent activity"
+msgstr ""
+
+#: templates/admin/dashboard.php:59
+msgid "Open logs"
+msgstr ""
+
+#: templates/admin/inspector.php:12
+msgid "Request inspection is opt-in"
+msgstr ""
+
+#: templates/admin/inspector.php:13
+msgid "When enabled, each REST request stores: method, route, status, duration, response size, user ID, anonymised IP, user agent, request headers, query parameters, response headers and error details. Authorization headers, cookies, passwords, tokens, keys, nonces and common personal fields (email, phone, address, names) are replaced with [REDACTED]."
+msgstr ""
+
+#: templates/admin/inspector.php:14
+msgid "Request and response bodies are only stored if you also enable body capture — they are redacted and truncated to the size set in Settings."
+msgstr ""
+
+#: templates/admin/inspector.php:17
+msgid "Inspect REST requests"
+msgstr ""
+
+#: templates/admin/inspector.php:18
+msgid "Also capture bodies"
+msgstr ""
+
+#: templates/admin/inspector.php:25
+msgid "Search"
+msgstr ""
+
+#: templates/admin/inspector.php:26
+msgid "Route or request ID…"
+msgstr ""
+
+#: templates/admin/inspector.php:28 templates/admin/logs.php:19
+msgid "Status"
+msgstr ""
+
+#: templates/admin/inspector.php:30 templates/admin/logs.php:21
+msgid "Any status"
+msgstr ""
+
+#: templates/admin/inspector.php:34
+msgid "Delete all"
+msgstr ""
+
+#: templates/admin/health.php:15
+msgid "Scan again"
+msgstr ""
+
+#: templates/admin/health.php:16
+msgid "Setup wizard"
+msgstr ""
+
+#: templates/admin/health.php:21
+msgid "Checks"
+msgstr ""
+
+#: templates/admin/health.php:22
+msgid "One-click fixes never block administrators."
+msgstr ""
+
+#: templates/admin/changes.php:12
+msgid "API changelog"
+msgstr ""
+
+#: templates/admin/changes.php:13
+msgid "Check now"
+msgstr ""
+
+#: templates/admin/changes.php:15
+msgid "The toolkit takes a snapshot of every REST route after plugin, theme and core updates and once a day. When routes, methods or parameters are added or removed you see it here — and get an alert if something your apps use disappears."
+msgstr ""
+
+#: templates/admin/monitors.php:14
+msgid "Monitors"
+msgstr ""
+
+#: templates/admin/monitors.php:15
+msgid "New monitor"
+msgstr ""
+
+#: templates/admin/monitors.php:17
+msgid "Checks an endpoint every few minutes and alerts you when it goes down, gets slow or returns the wrong data. Works for this site and for external APIs allowed in Settings."
+msgstr ""
+
+#: templates/admin/logs.php:13
+msgid "Search logs"
+msgstr ""
+
+#: templates/admin/logs.php:14
+msgid "Route, error or request ID…"
+msgstr ""
+
+#: templates/admin/logs.php:16 templates/admin/endpoints.php:18
+msgid "Method"
+msgstr ""
+
+#: templates/admin/logs.php:17
+msgid "Any method"
+msgstr ""
+
+#: templates/admin/logs.php:22
+msgid "Errors (4xx + 5xx)"
+msgstr ""
+
+#: templates/admin/logs.php:27
+msgid "Source"
+msgstr ""
+
+#: templates/admin/logs.php:28
+msgid "Any source"
+msgstr ""
+
+#: templates/admin/logs.php:28
+msgid "Live traffic"
+msgstr ""
+
+#: templates/admin/logs.php:28
+msgid "Request tester"
+msgstr ""
+
+#: templates/admin/logs.php:30
+msgid "Endpoint prefix, e.g. /wp/v2/posts"
+msgstr ""
+
+#: templates/admin/logs.php:30
+msgid "Endpoint"
+msgstr ""
+
+#: templates/admin/logs.php:31
+msgid "User ID"
+msgstr ""
+
+#: templates/admin/logs.php:34
+msgid "Slow only"
+msgstr ""
+
+#: templates/admin/logs.php:35
+msgid "Filter"
+msgstr ""
+
+#: templates/admin/logs.php:36
+msgid "Reset"
+msgstr ""
+
+#: templates/admin/logs.php:41
+msgid "Delete selected"
+msgstr ""
+
+#: templates/admin/logs.php:42
+msgid "Delete all matching"
+msgstr ""
+
+#: templates/admin/builder.php:12
+msgid "Custom endpoints"
+msgstr ""
+
+#: templates/admin/builder.php:13
+msgid "New endpoint"
+msgstr ""
+
+#: templates/admin/builder.php:18
+#, php-format
+msgid "Create clean, read-only JSON endpoints without code at %s. Pick the content and exactly the fields you need — perfect for apps, widgets and other sites. Only published, non-password-protected content is returned."
+msgstr ""
+
+#: templates/admin/webhooks.php:12
+msgid "Outgoing webhooks"
+msgstr ""
+
+#: templates/admin/webhooks.php:13
+msgid "New webhook"
+msgstr ""
+
+#: templates/admin/webhooks.php:15
+msgid "Tell other apps (Zapier, Make, n8n, your own server) when something happens on this site. Deliveries are sent in the background, signed with a secret (X-WPRAT-Signature: sha256=…) and retried once on failure. Only public HTTPS addresses are allowed."
+msgstr ""
+
+#: templates/admin/docs.php:13
+msgid "Browse & try"
+msgstr ""
+
+#: templates/admin/docs.php:14
+msgid "Interactive reference of this site's API. Click an endpoint to see its parameters, then \"Try it\" to open it in the Request Tester."
+msgstr ""
+
+#: templates/admin/docs.php:16
+msgid "Search endpoints…"
+msgstr ""
+
+#: templates/admin/docs.php:16 templates/admin/endpoints.php:13
+msgid "Search endpoints"
+msgstr ""
+
+#: templates/admin/docs.php:21
+msgid "Share your API docs"
+msgstr ""
+
+#: templates/admin/docs.php:22
+msgid "Publish the OpenAPI spec for developers"
+msgstr ""
+
+#: templates/admin/docs.php:26
+#, php-format
+msgid "When on, anyone can download the spec at %s (it lists routes and parameters — the same information the public REST index already shows — never data or secrets). Off: only toolkit managers can."
+msgstr ""
+
+#: templates/admin/docs.php:33
+msgid "Generate API documentation"
+msgstr ""
+
+#: templates/admin/docs.php:34
+msgid "Builds an OpenAPI 3.0 specification (import into Postman, Insomnia, Swagger UI) or a Markdown reference from the routes registered on this site."
+msgstr ""
+
+#: templates/admin/docs.php:38
+msgid "Namespaces"
+msgstr ""
+
+#: templates/admin/docs.php:40
+msgid "Leave all unchecked to include every namespace."
+msgstr ""
+
+#: templates/admin/docs.php:43
+msgid "Generate OpenAPI (JSON)"
+msgstr ""
+
+#: templates/admin/docs.php:44
+msgid "Generate Markdown"
+msgstr ""
+
+#: templates/admin/docs.php:51
+msgid "Copy"
+msgstr ""
+
+#: templates/admin/docs.php:52
+msgid "Download"
+msgstr ""
+
+#: templates/admin/alerts.php:12
+msgid "Where to send alerts"
+msgstr ""
+
+#: templates/admin/alerts.php:13
+msgid "Email addresses (comma separated)"
+msgstr ""
+
+#: templates/admin/alerts.php:14
+msgid "Slack incoming webhook URL"
+msgstr ""
+
+#: templates/admin/alerts.php:15
+msgid "Other webhook URL (Discord, Teams, Zapier…)"
+msgstr ""
+
+#: templates/admin/alerts.php:16
+msgid "Wait between repeated alerts of the same kind (minutes)"
+msgstr ""
+
+#: templates/admin/alerts.php:17
+msgid "Send a test alert"
+msgstr ""
+
+#: templates/admin/alerts.php:20
+msgid "What to alert about"
+msgstr ""
+
+#: templates/admin/alerts.php:23
+msgid "Weekly API report by email"
+msgstr ""
+
+#: templates/admin/alerts.php:24
+msgid "Preview this week's report"
+msgstr ""
+
+#: templates/admin/alerts.php:29
+msgid "Save alert settings"
+msgstr ""
+
+#: templates/admin/access.php:11
+msgid "Decide who may use which REST endpoints. Start in Preview mode: nothing is blocked, the toolkit only records what would have been blocked. Administrators are never blocked."
+msgstr ""
+
+#: templates/admin/access.php:15
+msgid "Access control"
+msgstr ""
+
+#: templates/admin/access.php:17
+msgid "Enable access rules"
+msgstr ""
+
+#: templates/admin/access.php:20 templates/admin/access.php:21
+msgid "Mode"
+msgstr ""
+
+#: templates/admin/access.php:22
+msgid "Preview (log only)"
+msgstr ""
+
+#: templates/admin/access.php:23
+msgid "Enforce (block)"
+msgstr ""
+
+#: templates/admin/access.php:27
+msgid "Hide the user list from visitors (/wp/v2/users)"
+msgstr ""
+
+#: templates/admin/access.php:30
+msgid "Require login for the whole REST API (except the allowlist)"
+msgstr ""
+
+#: templates/admin/access.php:31
+msgid "Always public — route prefixes, one per line"
+msgstr ""
+
+#: templates/admin/access.php:33
+msgid "Keep routes that forms, shops, embeds and login need in this list."
+msgstr ""
+
+#: templates/admin/access.php:37
+msgid "Impact preview"
+msgstr ""
+
+#: templates/admin/access.php:37
+msgid "Visitor traffic, last 30 days"
+msgstr ""
+
+#: templates/admin/access.php:43
+msgid "Endpoint rules"
+msgstr ""
+
+#: templates/admin/access.php:44
+msgid "Add rule"
+msgstr ""
+
+#: templates/admin/access.php:46
+msgid "The most specific matching rule wins. Use a full route, a prefix ending in * (e.g. /wc/v3/*) or a route pattern copied from the Endpoint Explorer."
+msgstr ""
+
+#: templates/admin/access.php:51
+msgid "Rate limits"
+msgstr ""
+
+#: templates/admin/access.php:52
+msgid "Add limit"
+msgstr ""
+
+#: templates/admin/access.php:54
+msgid "Clients over the limit get HTTP 429 with a Retry-After header. Limits apply per IP address, per API key or per user. Administrators are not limited."
+msgstr ""
+
+#: templates/admin/access.php:58
+msgid "Save access settings"
+msgstr ""
+
+#: templates/admin/access.php:61
+msgid "Recent preview & block events"
+msgstr ""
+
+#: templates/admin/endpoints.php:14
+msgid "Search routes, arguments…"
+msgstr ""
+
+#: templates/admin/endpoints.php:16
+msgid "Namespace"
+msgstr ""
+
+#: templates/admin/endpoints.php:17
+msgid "All namespaces"
+msgstr ""
+
+#: templates/admin/endpoints.php:20
+msgid "All methods"
+msgstr ""
+
+#: templates/admin/endpoints.php:23
+msgid "Observed"
+msgstr ""
+
+#: templates/admin/endpoints.php:25
+msgid "Registered + observed"
+msgstr ""
+
+#: templates/admin/endpoints.php:26
+msgid "Observed in logs"
+msgstr ""
+
+#: templates/admin/endpoints.php:27
+msgid "Never observed"
+msgstr ""
+
+#: templates/admin/endpoints.php:32
+msgid "\"Registered\" routes come from WordPress route registration. \"Observed\" means the route appears in the activity log (last 30 days). Authentication is described from the permission callback, which is never executed here."
+msgstr ""
+
+#: templates/admin/endpoints.php:38
+msgid "Select a route to see its methods, arguments and permission details."
+msgstr ""
+
+#: templates/admin/request-tester.php:14
+msgid "Saved"
+msgstr ""
+
+#: templates/admin/request-tester.php:15
+msgid "History"
+msgstr ""
+
+#: templates/admin/request-tester.php:25
+msgid "Tick two entries to compare their responses."
+msgstr ""
+
+#: templates/admin/request-tester.php:28
+msgid "Compare"
+msgstr ""
+
+#: templates/admin/request-tester.php:29
+msgid "Clear history"
+msgstr ""
+
+#: templates/admin/request-tester.php:37
+msgid "HTTP method"
+msgstr ""
+
+#: templates/admin/request-tester.php:41
+msgid "Request URL"
+msgstr ""
+
+#: templates/admin/request-tester.php:43
+msgid "Send"
+msgstr ""
+
+#: templates/admin/request-tester.php:44
+msgid "Save"
+msgstr ""
+
+#: templates/admin/request-tester.php:47
+msgid "Transport"
+msgstr ""
+
+#: templates/admin/request-tester.php:49
+msgid "Automatic"
+msgstr ""
+
+#: templates/admin/request-tester.php:50
+msgid "In-process (this site)"
+msgstr ""
+
+#: templates/admin/request-tester.php:51
+msgid "Real HTTP request"
+msgstr ""
+
+#: templates/admin/request-tester.php:54
+msgid "Follow redirects"
+msgstr ""
+
+#: templates/admin/request-tester.php:59
+msgid "External APIs: off"
+msgstr ""
+
+#: templates/admin/request-tester.php:60
+msgid "External APIs: allowlist"
+msgstr ""
+
+#: templates/admin/request-tester.php:61
+msgid "External APIs: any public host"
+msgstr ""
+
+#: templates/admin/request-tester.php:66
+msgid "Environment"
+msgstr ""
+
+#: templates/admin/request-tester.php:69
+msgid "Manage"
+msgstr ""
+
+#: templates/admin/request-tester.php:74
+msgid "Params"
+msgstr ""
+
+#: templates/admin/request-tester.php:75
+msgid "Authorization"
+msgstr ""
+
+#: templates/admin/request-tester.php:76
+msgid "Headers"
+msgstr ""
+
+#: templates/admin/request-tester.php:77
+msgid "Body"
+msgstr ""
+
+#: templates/admin/request-tester.php:78
+msgid "Tests"
+msgstr ""
+
+#: templates/admin/request-tester.php:79
+msgid "Code"
+msgstr ""
+
+#: templates/admin/request-tester.php:86
+msgid "Type"
+msgstr ""
+
+#: templates/admin/request-tester.php:88
+msgid "Current session (your login, in-process)"
+msgstr ""
+
+#: templates/admin/request-tester.php:89
+msgid "No auth (anonymous visitor)"
+msgstr ""
+
+#: templates/admin/request-tester.php:90
+msgid "WordPress Application Password"
+msgstr ""
+
+#: templates/admin/request-tester.php:91
+msgid "Toolkit API key"
+msgstr ""
+
+#: templates/admin/request-tester.php:92
+msgid "Bearer token"
+msgstr ""
+
+#: templates/admin/request-tester.php:93
+msgid "Basic auth"
+msgstr ""
+
+#: templates/admin/request-tester.php:97
+msgid "Username"
+msgstr ""
+
+#: templates/admin/request-tester.php:98
+msgid "Password"
+msgstr ""
+
+#: templates/admin/request-tester.php:101
+msgid "Token"
+msgstr ""
+
+#: templates/admin/request-tester.php:104
+msgid "Passwords and tokens are only used for this request. They are never saved, logged or added to history."
+msgstr ""
+
+#: templates/admin/request-tester.php:110
+msgid "Body type"
+msgstr ""
+
+#: templates/admin/request-tester.php:111
+msgid "None"
+msgstr ""
+
+#: templates/admin/request-tester.php:115
+msgid "Raw"
+msgstr ""
+
+#: templates/admin/request-tester.php:118
+msgid "Request body"
+msgstr ""
+
+#: templates/admin/request-tester.php:120
+msgid "Format JSON"
+msgstr ""
+
+#: templates/admin/request-tester.php:126
+msgid "Checks that run automatically after each response. Saved with the request and used by the collection runner."
+msgstr ""
+
+#: templates/admin/request-tester.php:128
+msgid "Add check"
+msgstr ""
+
+#: templates/admin/request-tester.php:132
+msgid "Language"
+msgstr ""
+
+#: templates/admin/request-tester.php:141
+msgid "Copy code"
+msgstr ""
+
+#: templates/admin/request-tester.php:142
+msgid "Passwords and tokens are shown as placeholders — paste your own."
+msgstr ""
+
+#: templates/admin/request-tester.php:151
+msgid "Send a request to see the response here."
+msgstr ""
+
+#: templates/admin/abilities.php:13
+msgid "Registered abilities"
+msgstr ""
+
+#: templates/admin/abilities.php:14
+msgid "Filter abilities…"
+msgstr ""
+
+#: templates/admin/abilities.php:14
+msgid "Filter abilities"
+msgstr ""
+
+#: templates/admin/abilities.php:16
+msgid "Abilities are actions that plugins make available to AI assistants and automation tools (WordPress 6.9+). See which ones exist, which AI agents can reach through MCP, and try them yourself."
+msgstr ""
+
+#: templates/admin/abilities.php:20
+msgid "MCP server endpoints"
+msgstr ""
+
+#: templates/admin/security.php:13
+msgid "The security monitor only observes and recommends. It never disables REST endpoints or blocks requests."
+msgstr ""
+
+#: templates/admin/security.php:17
+msgid "Recommendations"
+msgstr ""
+
+#: templates/admin/security.php:21
+msgid "REST API exposure"
+msgstr ""
+
+#: templates/admin/security.php:27
+msgid "Events by type"
+msgstr ""
+
+#: templates/admin/security.php:31
+msgid "Clients with most failures"
+msgstr ""
+
+#: templates/admin/security.php:31
+msgid "IPs are anonymised"
+msgstr ""
+
+#: templates/admin/security.php:37
+msgid "Security events"
+msgstr ""
+
+#: templates/admin/security.php:39
+msgid "Event type"
+msgstr ""
+
+#: templates/admin/security.php:40
+msgid "All events"
+msgstr ""
+
+#: templates/admin/security.php:41
+msgid "Severity"
+msgstr ""
+
+#: templates/admin/security.php:43
+msgid "Any severity"
+msgstr ""
+
+#: templates/admin/security.php:44
+msgid "Info"
+msgstr ""
+
+#: templates/admin/security.php:45
+msgid "Warning"
+msgstr ""
+
+#: templates/admin/security.php:46
+msgid "Critical"
+msgstr ""
+
+#: templates/admin/performance.php:13
+msgid "Durations measure REST dispatch time inside WordPress (routing, permission check and callback) and the JSON payload size. Turn on \"Query details\" in Settings to also record database queries and memory per request."
+msgstr ""
+
+#: templates/admin/performance.php:14
+msgid "Performance monitoring is disabled in Settings, so new requests are logged without timings."
+msgstr ""
+
+#: templates/admin/performance.php:22
+msgid "Slowest requests"
+msgstr ""
+
+#: templates/admin/performance.php:26
+msgid "Frequently failing endpoints"
+msgstr ""
+
+#: templates/admin/performance.php:31
+msgid "Endpoint performance"
+msgstr ""
+
+#: templates/admin/performance.php:37
+msgid "Response cache"
+msgstr ""
+
+#: templates/admin/performance.php:38
+msgid "Serve repeated public GET requests from cache to make your API faster. Only anonymous requests without credentials are cached, so private data is never stored. The cache clears automatically when content changes."
+msgstr ""
+
+#: templates/admin/performance.php:45
+msgid "Enable response cache"
+msgstr ""
+
+#: templates/admin/performance.php:46
+msgid "Default cache time (seconds)"
+msgstr ""
+
+#: templates/admin/performance.php:47
+msgid "Never cache these route prefixes"
+msgstr ""
+
+#: templates/admin/performance.php:50
+msgid "Per-route cache time (0 = do not cache)"
+msgstr ""
+
+#: templates/admin/performance.php:52
+msgid "Add route"
+msgstr ""
+
+#: templates/admin/performance.php:56
+msgid "Save cache settings"
+msgstr ""
+
+#: templates/admin/performance.php:57
+msgid "Clear cache now"
+msgstr ""
+
+#: includes/Modules/class-request-inspector.php:158
+msgid "Record not found."
+msgstr ""
+
+#: includes/Modules/class-request-inspector.php:183
+msgid "Inspection records deleted."
+msgstr ""
+
+#: includes/Modules/class-request-inspector.php:198
+msgid "Inspection settings updated."
+msgstr ""
+
+#: includes/Modules/class-health.php:81
+msgid "HTTPS is used"
+msgstr ""
+
+#: includes/Modules/class-health.php:81 includes/Modules/class-auth-manager.php:769
+msgid "Credentials are encrypted in transit."
+msgstr ""
+
+#: includes/Modules/class-health.php:81
+msgid "Local development site: HTTPS not required."
+msgstr ""
+
+#: includes/Modules/class-health.php:81
+msgid "Credentials sent over HTTP can be intercepted. Enable HTTPS with your host."
+msgstr ""
+
+#: includes/Modules/class-health.php:86
+msgid "User accounts are not listed to visitors"
+msgstr ""
+
+#: includes/Modules/class-health.php:89
+msgid "Anonymous visitors can list usernames via /wp/v2/users."
+msgstr ""
+
+#: includes/Modules/class-health.php:89
+msgid "Visitors cannot list user accounts."
+msgstr ""
+
+#: includes/Modules/class-health.php:92
+msgid "Hide user list"
+msgstr ""
+
+#: includes/Modules/class-health.php:99
+msgid "Every route has a permission check"
+msgstr ""
+
+#: includes/Modules/class-health.php:102
+msgid "All plugin routes declare a permission_callback."
+msgstr ""
+
+#: includes/Modules/class-health.php:102
+#, php-format
+msgid "%d route(s) have no permission_callback."
+msgstr ""
+
+#: includes/Modules/class-health.php:105
+msgid "Review routes"
+msgstr ""
+
+#: includes/Modules/class-health.php:114
+msgid "API keys expire"
+msgstr ""
+
+#: includes/Modules/class-health.php:117
+msgid "Every active key has an expiry date."
+msgstr ""
+
+#: includes/Modules/class-health.php:117
+#, php-format
+msgid "%d active key(s) never expire."
+msgstr ""
+
+#: includes/Modules/class-health.php:120 includes/Modules/class-health.php:131
+msgid "Review keys"
+msgstr ""
+
+#: includes/Modules/class-health.php:125
+msgid "No unused API keys"
+msgstr ""
+
+#: includes/Modules/class-health.php:128
+msgid "No active key has been unused for 90 days."
+msgstr ""
+
+#: includes/Modules/class-health.php:128
+#, php-format
+msgid "%d active key(s) unused for 90+ days. Revoke what is no longer needed."
+msgstr ""
+
+#: includes/Modules/class-health.php:143
+msgid "Few server errors (5xx)"
+msgstr ""
+
+#: includes/Modules/class-health.php:146
+#, php-format
+msgid "%s%% of requests in the last 24 hours returned 5xx."
+msgstr ""
+
+#: includes/Modules/class-health.php:146 includes/Modules/class-health.php:158
+msgid "No traffic in the last 24 hours."
+msgstr ""
+
+#: includes/Modules/class-health.php:149
+msgid "Open errors"
+msgstr ""
+
+#: includes/Modules/class-health.php:155
+msgid "Responses are fast"
+msgstr ""
+
+#: includes/Modules/class-health.php:158
+#, php-format
+msgid "%s%% of requests were slower than the slow threshold."
+msgstr ""
+
+#: includes/Modules/class-health.php:161
+msgid "Open performance"
+msgstr ""
+
+#: includes/Modules/class-health.php:168
+msgid "API activity is logged"
+msgstr ""
+
+#: includes/Modules/class-health.php:171
+msgid "Logging is on."
+msgstr ""
+
+#: includes/Modules/class-health.php:171
+msgid "Without logs you cannot investigate problems."
+msgstr ""
+
+#: includes/Modules/class-health.php:174
+msgid "Turn on logging"
+msgstr ""
+
+#: includes/Modules/class-health.php:179
+msgid "Security monitoring is on"
+msgstr ""
+
+#: includes/Modules/class-health.php:182
+msgid "Failures and suspicious patterns are recorded."
+msgstr ""
+
+#: includes/Modules/class-health.php:182
+msgid "Attacks would go unnoticed."
+msgstr ""
+
+#: includes/Modules/class-health.php:185
+msgid "Turn on"
+msgstr ""
+
+#: includes/Modules/class-health.php:190
+msgid "Logs are not kept forever"
+msgstr ""
+
+#: includes/Modules/class-health.php:193
+#, php-format
+msgid "Records are kept for %d days."
+msgstr ""
+
+#: includes/Modules/class-health.php:196
+msgid "Keep 30 days"
+msgstr ""
+
+#: includes/Modules/class-health.php:201
+msgid "Request tester cannot reach any host"
+msgstr ""
+
+#: includes/Modules/class-health.php:204
+msgid "External testing allows any public host. An allowlist is safer."
+msgstr ""
+
+#: includes/Modules/class-health.php:204
+msgid "External testing is off or limited to an allowlist."
+msgstr ""
+
+#: includes/Modules/class-health.php:207
+msgid "Open settings"
+msgstr ""
+
+#: includes/Modules/class-health.php:215
+msgid "CORS is not wide open with credentials"
+msgstr ""
+
+#: includes/Modules/class-health.php:218
+msgid "CORS configuration is safe."
+msgstr ""
+
+#: includes/Modules/class-health.php:218
+msgid "Any website may send credentialed requests. List your front-end origins instead of \"*\"."
+msgstr ""
+
+#: includes/Modules/class-health.php:221
+msgid "Open CORS"
+msgstr ""
+
+#: includes/Modules/class-health.php:226
+msgid "PHP errors are not shown in API responses"
+msgstr ""
+
+#: includes/Modules/class-health.php:226
+msgid "WP_DEBUG_DISPLAY is on: PHP notices can leak into JSON and break clients."
+msgstr ""
+
+#: includes/Modules/class-health.php:226
+msgid "Errors are not displayed."
+msgstr ""
+
+#: includes/Modules/class-health.php:292
+msgid "REST API Health Score"
+msgstr ""
+
+#: includes/Modules/class-health.php:310
+#, php-format
+msgid "REST API Health Score: %1$d/100 (%2$s)"
+msgstr ""
+
+#: includes/Modules/class-health.php:313 includes/Admin/class-menu.php:34
+msgid "Security"
+msgstr ""
+
+#: includes/Modules/class-health.php:316
+msgid "Checks by WP REST API Toolkit."
+msgstr ""
+
+#: includes/Modules/class-health.php:317
+msgid "Open REST API Health"
+msgstr ""
+
+#: includes/Modules/class-health.php:334
+msgid "Unknown fix."
+msgstr ""
+
+#: includes/Modules/class-health.php:336
+msgid "Fixed."
+msgstr ""
+
+#: includes/Modules/class-collections.php:200
+msgid "Unsupported file. Import a Postman v2.1 collection or an OpenAPI 3 JSON file."
+msgstr ""
+
+#: includes/Modules/class-collections.php:209
+msgid "The file is larger than 5 MB."
+msgstr ""
+
+#: includes/Modules/class-collections.php:213
+msgid "The file is not valid JSON."
+msgstr ""
+
+#: includes/Modules/class-collections.php:228
+#, php-format
+msgid "Imported %1$d requests into \"%2$s\". Secrets in headers were not imported."
+msgstr ""
+
+#: includes/Modules/class-collections.php:344 includes/Modules/class-auth-manager.php:718
+msgid "Enter a name."
+msgstr ""
+
+#: includes/Modules/class-collections.php:349
+msgid "Collection renamed."
+msgstr ""
+
+#: includes/Modules/class-collections.php:361
+#, php-format
+msgid "Deleted %d requests."
+msgstr ""
+
+#: includes/Modules/class-alerts.php:84
+msgid "The Slack URL must be an incoming webhook (https://hooks.slack.com/…)."
+msgstr ""
+
+#: includes/Modules/class-alerts.php:227
+msgid "REST API error spike"
+msgstr ""
+
+#: includes/Modules/class-alerts.php:230
+msgid "Repeated failed authentication on the REST API"
+msgstr ""
+
+#: includes/Modules/class-alerts.php:234
+msgid "REST API is getting slow"
+msgstr ""
+
+#: includes/Modules/class-alerts.php:308
+msgid "Alert settings saved."
+msgstr ""
+
+#: includes/Modules/class-alerts.php:318
+msgid "Add an email, Slack URL or webhook first, then save."
+msgstr ""
+
+#: includes/Modules/class-alerts.php:321
+msgid "Too many test alerts. Try again later."
+msgstr ""
+
+#: includes/Modules/class-alerts.php:323
+msgid "Test alert from WP REST API Toolkit"
+msgstr ""
+
+#: includes/Modules/class-alerts.php:323
+msgid "If you can read this, alerts are working."
+msgstr ""
+
+#: includes/Modules/class-alerts.php:327
+msgid "Test alert sent."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:206
+msgid "Serve the site over HTTPS so API credentials are never sent in clear text."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:212
+msgid "Anonymous visitors can list user accounts via /wp/v2/users (it lists users with published posts). If usernames should stay private, restrict this endpoint with a filter or a security plugin. The toolkit does not change this for you."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:219
+#, php-format
+msgid "%d route(s) were registered without a permission_callback and are publicly reachable. Ask the responsible plugin author to add one."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:226
+#, php-format
+msgid "%d write route(s) are explicitly public (__return_true). Review them to make sure that is intended."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:232
+msgid "Error responses in the last hour are well above the 24-hour average. Check the logs for the affected endpoints."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:238
+msgid "Security monitoring is disabled, so new events are not recorded."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:244
+msgid "The request tester may call any public host. Prefer an allowlist of the APIs you actually test."
+msgstr ""
+
+#: includes/Modules/class-security-monitor.php:249
+msgid "Give each integration its own Application Password or toolkit key, set expiry dates, and revoke unused credentials."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:33
+msgid "ID"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:34
+msgid "Title"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:35
+msgid "Slug"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:36
+msgid "Link"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:37
+msgid "Date"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:38
+msgid "Modified date"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:39
+msgid "Excerpt"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:40
+msgid "Content (HTML)"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:41
+msgid "Author name"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:42
+msgid "Featured image URL"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:43
+msgid "Categories"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:44
+msgid "Tags"
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:122
+msgid "An API key or token is required."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:124
+msgid "Log in to use this endpoint."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:247
+msgid "Enter a URL slug."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:250
+msgid "Choose a public content type."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:271
+msgid "Pick at least one field."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:301
+msgid "Another endpoint already uses this slug."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:362
+msgid "Endpoint saved."
+msgstr ""
+
+#: includes/Modules/class-endpoint-builder.php:376
+msgid "Endpoint deleted."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:23
+msgid "OK — the request succeeded."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:24
+msgid "Created — a new resource was created."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:25
+msgid "No Content — success, and the server returned no body."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:26
+msgid "Moved Permanently — the resource has a new URL (see the Location header)."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:27
+msgid "Found — temporary redirect (see the Location header)."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:28
+msgid "Not Modified — the cached copy is still valid."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:29
+msgid "Bad Request — a parameter is missing or invalid. Check the error message and the route's arguments in the Endpoint Explorer."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:30
+msgid "Unauthorized — you are not authenticated. Check the credentials, or that the Authorization header reaches WordPress."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:31
+msgid "Forbidden — you are authenticated but not allowed to do this (missing capability, read-only key, or missing X-WP-Nonce for cookie auth)."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:32
+msgid "Not Found — the route or the resource does not exist. \"rest_no_route\" means the URL/method combination is not registered."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:33
+msgid "Method Not Allowed — the route exists but not for this HTTP method."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:34
+msgid "Conflict — the request conflicts with the current state of the resource."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:35
+msgid "Payload Too Large — the server rejected the request body size."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:36
+msgid "Unprocessable Entity — the data is well-formed but failed validation."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:37
+msgid "Too Many Requests — a rate limit was hit. Wait before retrying (see Retry-After)."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:38
+msgid "Internal Server Error — the server hit an error. Check the PHP error log (WP_DEBUG_LOG)."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:39
+msgid "Bad Gateway — an upstream server returned an invalid response."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:40
+msgid "Service Unavailable — the server is overloaded or in maintenance mode."
+msgstr ""
+
+#: includes/Modules/class-response-viewer.php:41
+msgid "Gateway Timeout — an upstream server did not respond in time."
+msgstr ""
+
+#: includes/Modules/class-docs-generator.php:254
+msgid "Your OpenAPI spec is now public."
+msgstr ""
+
+#: includes/Modules/class-docs-generator.php:254
+msgid "Your OpenAPI spec is private again."
+msgstr ""
+
+#: includes/Modules/class-change-detector.php:128
+msgid "REST API routes removed or changed"
+msgstr ""
+
+#: includes/Modules/class-change-detector.php:156
+msgid "Manual snapshot"
+msgstr ""
+
+#: includes/Modules/class-change-detector.php:160
+msgid "No changes since the last snapshot."
+msgstr ""
+
+#: includes/Modules/class-change-detector.php:160
+msgid "Snapshot saved."
+msgstr ""
+
+#: includes/Modules/class-endpoint-explorer.php:241
+msgid "Unknown route."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:192 includes/Modules/class-jwt.php:204
+msgid "Malformed token."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:196
+msgid "Unsupported token algorithm."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:200
+msgid "Invalid token signature."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:208
+msgid "Token was issued by another site."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:211
+msgid "Token has expired. Use your refresh token to get a new one."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:214
+msgid "Token is not valid yet."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:218
+msgid "Token user no longer exists."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:221
+msgid "Token has been revoked."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:364
+msgid "JWT authentication is not enabled on this site."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:429
+msgid "Too many failed login attempts. Try again later."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:444
+msgid "Invalid username or password."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:459
+msgid "Invalid or expired refresh token."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:488
+msgid "Send a refresh_token or authenticate to revoke all tokens."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:504
+msgid "Send a valid access token as \"Authorization: Bearer <token>\"."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:569
+msgid "JWT settings saved."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:582
+msgid "Signing secret rotated. All JWTs were revoked."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:593
+msgid "Session not found."
+msgstr ""
+
+#: includes/Modules/class-jwt.php:599
+msgid "Session revoked."
+msgstr ""
+
+#: includes/Modules/class-monitors.php:55
+msgid "Every 5 minutes (WP REST API Toolkit)"
+msgstr ""
+
+#: includes/Modules/class-monitors.php:118
+#, php-format
+msgid "Status %1$d (expected %2$d)"
+msgstr ""
+
+#: includes/Modules/class-monitors.php:122
+#, php-format
+msgid "Slow: %1$d ms (limit %2$d ms)"
+msgstr ""
+
+#: includes/Modules/class-monitors.php:126
+#, php-format
+msgid "Response does not contain \"%s\""
+msgstr ""
+
+#: includes/Modules/class-monitors.php:160
+#, php-format
+msgid "Monitor down: %s"
+msgstr ""
+
+#: includes/Modules/class-monitors.php:163
+#, php-format
+msgid "Monitor recovered: %s"
+msgstr ""
+
+#: includes/Modules/class-monitors.php:222
+msgid "Enter a name, method and a full URL."
+msgstr ""
+
+#: includes/Modules/class-monitors.php:254
+msgid "Monitor saved."
+msgstr ""
+
+#: includes/Modules/class-monitors.php:271
+msgid "Monitor deleted."
+msgstr ""
+
+#: includes/Modules/class-monitors.php:283
+msgid "Monitor not found."
+msgstr ""
+
+#: includes/Modules/class-settings.php:135
+#, php-format
+msgid "%1$s must be between %2$d and %3$d."
+msgstr ""
+
+#: includes/Modules/class-settings.php:162
+#, php-format
+msgid "Ignored invalid allowlist host: %s"
+msgstr ""
+
+#: includes/Modules/class-settings.php:223
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Modules/class-settings.php:237
+msgid "Settings reset to defaults."
+msgstr ""
+
+#: includes/Modules/class-settings.php:265
+msgid "Import file is too large."
+msgstr ""
+
+#: includes/Modules/class-settings.php:269
+msgid "This is not a valid WP REST API Toolkit settings file."
+msgstr ""
+
+#: includes/Modules/class-settings.php:276
+msgid "Settings imported."
+msgstr ""
+
+#: includes/Modules/class-settings.php:298
+#, php-format
+msgid "Retention cleanup removed %d records."
+msgstr ""
+
+#: includes/Modules/class-settings.php:303
+msgid "Unknown dataset."
+msgstr ""
+
+#: includes/Modules/class-settings.php:306
+msgid "Data deleted."
+msgstr ""
+
+#: includes/Modules/class-abilities.php:114
+msgid "The Abilities API needs WordPress 6.9 or newer."
+msgstr ""
+
+#: includes/Modules/class-abilities.php:118
+msgid "Ability not found."
+msgstr ""
+
+#: includes/Modules/class-abilities.php:121
+msgid "This ability cannot be executed."
+msgstr ""
+
+#: includes/Modules/class-abilities.php:152
+msgid "Rate limit reached. Wait a minute."
+msgstr ""
+
+#: includes/Modules/class-abilities.php:157
+msgid "Input must be valid JSON."
+msgstr ""
+
+#: includes/Modules/class-cache.php:273
+msgid "Cache settings saved."
+msgstr ""
+
+#: includes/Modules/class-cache.php:283
+msgid "Cache cleared."
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:30
+msgid "Post published"
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:31
+msgid "Published post updated"
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:32
+msgid "Post moved to trash"
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:33
+msgid "User registered"
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:34
+msgid "Comment approved"
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:37
+msgid "WooCommerce order status changed"
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:334
+msgid "Enter a name, event and destination URL."
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:363
+msgid "Webhook saved."
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:380
+msgid "Webhook deleted."
+msgstr ""
+
+#: includes/Modules/class-webhooks.php:390
+msgid "Too many test deliveries. Try again later."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:231
+msgid "Too many failed API key attempts from one client."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:232
+msgid "Too many failed authentication attempts. Try again later."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:246
+msgid "Invalid or inactive API key."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:326
+msgid "This API key is read-only."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:343
+msgid "This API key is not allowed to access this namespace."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:368
+msgid "Enter a name (up to 190 characters)."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:371
+msgid "The selected user does not exist."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:375
+msgid "You can only create keys for yourself or for users you are allowed to edit."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:381
+msgid "Expiration must be a valid future date."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:413
+msgid "Could not save the credential."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:453 includes/Modules/class-auth-manager.php:478 includes/Modules/class-auth-manager.php:510
+msgid "Credential not found."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:591
+msgid "Too many keys created in the last hour."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:609
+msgid "API key created. Copy it now — it will not be shown again."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:625
+msgid "API key revoked."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:642
+msgid "API key regenerated. The old key no longer works."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:658
+msgid "API key deleted."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:697
+msgid "This WordPress version does not support Application Passwords."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:700
+msgid "Application Passwords require HTTPS (or a \"local\" environment type)."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:703
+msgid "Application Passwords are disabled by a plugin or theme (wp_is_application_passwords_available filter)."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:705
+msgid "Application Passwords are not available for your account."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:729
+msgid "Application password created. Copy it now — WordPress will not show it again."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:741 includes/Modules/class-request-tester.php:497 includes/Modules/class-request-tester.php:636
+msgid "Invalid request."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:748
+msgid "Application password revoked."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:767
+msgid "Site uses HTTPS"
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:769
+msgid "Credentials sent over plain HTTP can be intercepted. Use HTTPS in production."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:773
+msgid "Application Passwords"
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:775
+msgid "Available. Send them with HTTP Basic auth: username + application password."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:778
+msgid "Cookie authentication (REST nonce)"
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:780
+msgid "Logged-in browser requests must send the X-WP-Nonce header (action \"wp_rest\"). Without it WordPress treats the request as anonymous."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:788
+#, php-format
+msgid "%1$d active key(s), %2$d without an expiration date."
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:791
+msgid "Authorization header pass-through"
+msgstr ""
+
+#: includes/Modules/class-auth-manager.php:793
+msgid "Some Apache/CGI setups strip the Authorization header. If Basic or Bearer auth fails, send toolkit keys with the X-WPRAT-Key header instead, or add a rewrite rule that passes HTTP_AUTHORIZATION."
+msgstr ""
+
+#: includes/Modules/class-api-logs.php:184
+msgid "Log entry not found."
+msgstr ""
+
+#: includes/Modules/class-api-logs.php:206
+msgid "All logs deleted."
+msgstr ""
+
+#: includes/Modules/class-api-logs.php:225
+msgid "Nothing selected."
+msgstr ""
+
+#: includes/Modules/class-api-logs.php:244
+msgid "You do not have permission to export logs."
+msgstr ""
+
+#: includes/Modules/class-api-logs.php:219 includes/Modules/class-api-logs.php:233
+#, php-format
+msgid "%d log deleted."
+msgid_plural "%d logs deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/class-headless.php:325
+#, php-format
+msgid "Header \"%s\" is not in WordPress's allowed CORS headers. Enable the CORS manager and add it."
+msgstr ""
+
+#: includes/Modules/class-headless.php:331
+msgid "The CORS manager is off. WordPress core allows any origin for the REST API and echoes it back."
+msgstr ""
+
+#: includes/Modules/class-headless.php:339
+#, php-format
+msgid "Origin %s is not in the allowed origins list."
+msgstr ""
+
+#: includes/Modules/class-headless.php:343
+#, php-format
+msgid "Method %s is not allowed."
+msgstr ""
+
+#: includes/Modules/class-headless.php:349
+#, php-format
+msgid "Request header \"%s\" is not in the allowed headers."
+msgstr ""
+
+#: includes/Modules/class-headless.php:353
+msgid "The app sends cookies/credentials, but \"Allow credentials\" is off."
+msgstr ""
+
+#: includes/Modules/class-headless.php:359
+msgid "The browser would block this request."
+msgstr ""
+
+#: includes/Modules/class-headless.php:359
+msgid "The browser would allow this request."
+msgstr ""
+
+#: includes/Modules/class-headless.php:419
+msgid "Headless settings saved. New fields and endpoints appear in the Endpoint Explorer."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:66
+msgid "Unsupported HTTP method."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:72
+msgid "Enter a valid http(s) URL."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:81
+msgid "Request body is larger than 1 MB."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:87
+#, php-format
+msgid "The JSON body is invalid: %s"
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:161
+msgid "In-process mode only works for this site's REST API."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:164
+msgid "In-process mode supports \"Current session\" and \"No auth\" only. Use HTTP mode to test Application Passwords or API keys."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:170
+msgid "Your login cookie is never forwarded over HTTP. Choose another authentication method or use in-process mode."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:179
+msgid "\"Current session\" only works for this site. Choose another authentication method for external APIs."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:283
+msgid "Enter a username and password."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:289
+msgid "Enter a valid toolkit API key (wprat_…)."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:295
+msgid "Enter a bearer token."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:349
+msgid "TLS certificate verification is always enabled. Local development sites with self-signed certificates should be tested in in-process mode or over http://."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:363
+#, php-format
+msgid "Blocked redirect: %s"
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:493
+msgid "Rate limit reached for the request tester. Wait a minute and try again."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:558
+msgid "History cleared."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:600
+msgid "Saved request not found."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:642
+msgid "Enter a name for this request."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:684
+msgid "Request saved."
+msgstr ""
+
+#: includes/Modules/class-request-tester.php:724
+msgid "Saved request deleted."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:83
+msgid "WP REST API Toolkit is ready."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:84
+msgid "Get your REST API Health Score in 60 seconds."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:86
+msgid "Run setup"
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:94
+msgid "You have run 10 successful API tests with WP REST API Toolkit. If it saves you time, a short review helps other developers find it."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:96
+msgid "Leave a review ↗"
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:145
+msgid "Logging and security monitoring are on."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:149
+msgid "User list hidden from visitors."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:153
+msgid "JWT authentication enabled."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:161
+msgid "CORS allowed for your front end."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:170
+msgid "Weekly email summary enabled."
+msgstr ""
+
+#: includes/Modules/class-onboarding.php:183
+msgid "Access Control preview started (nothing is blocked yet)."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:298
+msgid "You are not allowed to access this endpoint."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:298
+msgid "Authentication is required to access this endpoint."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:362
+msgid "Rate limit exceeded. Try again later."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:460
+msgid "Access rules saved and enforced."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:460
+msgid "Access rules saved."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:479
+msgid "Unknown preset."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:482
+msgid "Preset applied."
+msgstr ""
+
+#: includes/Modules/class-access-control.php:495
+msgid "Rate limits saved."
+msgstr ""
+
+#: includes/Admin/class-menu.php:24 includes/class-plugin.php:91
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/class-menu.php:25
+msgid "Health Score"
+msgstr ""
+
+#: includes/Admin/class-menu.php:26
+msgid "Request Tester"
+msgstr ""
+
+#: includes/Admin/class-menu.php:27
+msgid "Endpoint Explorer"
+msgstr ""
+
+#: includes/Admin/class-menu.php:28
+msgid "API Docs"
+msgstr ""
+
+#: includes/Admin/class-menu.php:29
+msgid "Endpoint Builder"
+msgstr ""
+
+#: includes/Admin/class-menu.php:30
+msgid "Headless & CORS"
+msgstr ""
+
+#: includes/Admin/class-menu.php:31
+msgid "AI Abilities"
+msgstr ""
+
+#: includes/Admin/class-menu.php:32
+msgid "Authentication"
+msgstr ""
+
+#: includes/Admin/class-menu.php:33
+msgid "Access Control"
+msgstr ""
+
+#: includes/Admin/class-menu.php:35
+msgid "Activity Logs"
+msgstr ""
+
+#: includes/Admin/class-menu.php:36
+msgid "Request Inspector"
+msgstr ""
+
+#: includes/Admin/class-menu.php:37
+msgid "Performance"
+msgstr ""
+
+#: includes/Admin/class-menu.php:38
+msgid "Uptime Monitors"
+msgstr ""
+
+#: includes/Admin/class-menu.php:39
+msgid "API Changes"
+msgstr ""
+
+#: includes/Admin/class-menu.php:40
+msgid "Alerts"
+msgstr ""
+
+#: includes/Admin/class-menu.php:41
+msgid "Webhooks"
+msgstr ""
+
+#: includes/Admin/class-menu.php:42
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/class-menu.php:52
+msgid "Build & test"
+msgstr ""
+
+#: includes/Admin/class-menu.php:53
+msgid "Secure"
+msgstr ""
+
+#: includes/Admin/class-menu.php:54
+msgid "Monitor"
+msgstr ""
+
+#: includes/Admin/class-menu.php:55
+msgid "Automate"
+msgstr ""
+
+#: includes/Admin/class-menu.php:98
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/Admin/class-ajax.php:34
+msgid "Your session has expired. Please reload the page."
+msgstr ""
+
+#: includes/Admin/class-ajax.php:37
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/Admin/class-ajax.php:49
+msgid "Unexpected error. Check the PHP error log for details."
+msgstr ""
+
+#: includes/Admin/class-notices.php:39
+#, php-format
+msgid "WP REST API Toolkit: some database tables are missing (%s). Deactivate and reactivate the plugin to re-run the installer."
+msgstr ""
+
+#: includes/Admin/class-assets.php:115
+msgid "Confirm"
+msgstr ""
+
+#: includes/Admin/class-assets.php:116
+msgid "Cancel"
+msgstr ""
+
+#: includes/Admin/class-assets.php:117
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/class-assets.php:118
+msgid "Copied to clipboard"
+msgstr ""
+
+#: includes/Admin/class-assets.php:119
+msgid "Copy failed — select the text and copy manually."
+msgstr ""
+
+#: includes/Admin/class-assets.php:120
+msgid "Something went wrong."
+msgstr ""
+
+#: includes/Admin/class-assets.php:121
+msgid "Network error — check your connection and try again."
+msgstr ""
+
+#: includes/Admin/class-assets.php:122
+msgid "Loading…"
+msgstr ""
+
+#: includes/Admin/class-assets.php:123
+msgid "No data yet"
+msgstr ""
+
+#: includes/Admin/class-assets.php:124
+msgid "Previous"
+msgstr ""
+
+#: includes/Admin/class-assets.php:125
+msgid "Next"
+msgstr ""
+
+#: includes/Admin/class-assets.php:126
+msgid "Page"
+msgstr ""
+
+#: includes/Admin/class-assets.php:127
+msgid "of"
+msgstr ""
+
+#: includes/Admin/class-assets.php:129
+msgid "Empty response body"
+msgstr ""
+
+#: includes/Admin/class-assets.php:130
+msgid "Response is not valid JSON — showing raw text."
+msgstr ""
+
+#: includes/Admin/class-assets.php:131
+msgid "Binary response — not displayed."
+msgstr ""
+
+#: includes/class-security.php:191
+msgid "Enter a full URL including http:// or https://."
+msgstr ""
+
+#: includes/class-security.php:195
+msgid "Only http and https URLs are allowed."
+msgstr ""
+
+#: includes/class-security.php:198
+msgid "Credentials inside the URL are not allowed. Use the Authentication tab instead."
+msgstr ""
+
+#: includes/class-security.php:214
+msgid "External API testing is disabled. Only this site's REST API can be tested. An administrator can enable external testing in Settings."
+msgstr ""
+
+#: includes/class-security.php:217
+msgid "External requests must use HTTPS. Plain HTTP can be allowed in Settings."
+msgstr ""
+
+#: includes/class-security.php:221
+msgid "Only ports 80, 443, 8080 and 8443 are allowed for external requests."
+msgstr ""
+
+#: includes/class-security.php:224 includes/class-security.php:353
+msgid "This host points to an internal network and is blocked."
+msgstr ""
+
+#: includes/class-security.php:228
+#, php-format
+msgid "%s is not in the external host allowlist."
+msgstr ""
+
+#: includes/class-security.php:233 includes/class-security.php:361
+msgid "The hostname could not be resolved."
+msgstr ""
+
+#: includes/class-security.php:237
+msgid "The destination resolves to a private, loopback, link-local or reserved address and is blocked."
+msgstr ""
+
+#: includes/class-security.php:342
+msgid "Enter a full https:// URL."
+msgstr ""
+
+#: includes/class-security.php:346
+msgid "The destination must use HTTPS."
+msgstr ""
+
+#: includes/class-security.php:349
+msgid "Credentials inside the URL are not allowed."
+msgstr ""
+
+#: includes/class-security.php:357
+msgid "Only ports 80, 443, 8080 and 8443 are allowed."
+msgstr ""
+
+#: includes/class-security.php:365
+msgid "The destination resolves to a private or reserved address and is blocked."
+msgstr ""
+

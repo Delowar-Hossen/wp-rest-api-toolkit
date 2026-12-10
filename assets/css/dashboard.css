@@ -1,0 +1,40 @@
+/* WP REST API Toolkit — dashboard, metrics and charts */
+.wprat-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); gap: var(--wprat-gap); margin-bottom: var(--wprat-gap); }
+.wprat-stat { background: var(--wprat-surface); border: 1px solid var(--wprat-border); border-radius: var(--wprat-radius); padding: 14px 16px; box-shadow: var(--wprat-shadow); }
+.wprat-stat__label { color: var(--wprat-text-2); font-size: 12px; font-weight: 500; display: flex; align-items: center; gap: 6px; }
+.wprat-stat__value { font-size: 24px; font-weight: 650; margin-top: 4px; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.wprat-stat__value small { font-size: 13px; color: var(--wprat-text-2); font-weight: 500; margin-left: 2px; }
+.wprat-stat__hint { color: var(--wprat-text-2); font-size: 11.5px; margin-top: 2px; }
+.wprat-stat--success .wprat-stat__value { color: var(--wprat-success); }
+.wprat-stat--danger .wprat-stat__value { color: var(--wprat-danger); }
+.wprat-stat--warning .wprat-stat__value { color: var(--wprat-warning-text); }
+.wprat-stat.is-loading .wprat-stat__value { color: transparent; }
+.wprat-stat.is-loading .wprat-stat__value::after { content: ""; display: block; height: 22px; width: 70%; border-radius: 6px; background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%); background-size: 200% 100%; animation: wprat-shimmer 1.2s infinite; }
+
+.wprat-chart { position: relative; min-height: 220px; }
+.wprat-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wprat-chart--donut { display: flex; align-items: center; justify-content: center; }
+.wprat-chart .wprat-axis text { fill: var(--wprat-text-2); font-size: 10.5px; }
+.wprat-chart .wprat-grid-line { stroke: #f1f5f9; }
+.wprat-chart .wprat-hover-dot { opacity: 0; transition: opacity .1s; }
+.wprat-chart .wprat-col:hover .wprat-hover-dot, .wprat-chart .wprat-col:hover .wprat-col-bg { opacity: 1; }
+.wprat-chart .wprat-col-bg { opacity: 0; fill: #f1f5f9; }
+.wprat-chart .wprat-bar { transition: opacity .1s; }
+.wprat-chart .wprat-bar:hover { opacity: .8; }
+.wprat-chart-tip { position: absolute; pointer-events: none; background: var(--wprat-text); color: #fff; padding: 6px 9px; border-radius: 6px; font-size: 11.5px; white-space: nowrap; z-index: 3; transform: translate(-50%, -110%); box-shadow: var(--wprat-shadow-lg); }
+.wprat-chart-tip[hidden] { display: none; }
+.wprat-legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--wprat-text-2); }
+.wprat-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.wprat-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.wprat-donut-wrap { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.wprat-donut-center { font-size: 22px; font-weight: 650; fill: var(--wprat-text); }
+.wprat-donut-sub { font-size: 11px; fill: var(--wprat-text-2); }
+.wprat-hbar { display: grid; grid-template-columns: minmax(80px, max-content) minmax(0, 1fr) max-content; gap: 8px 12px; align-items: center; font-size: 12px; }
+.wprat-hbar__track { background: #f1f5f9; border-radius: 4px; height: 10px; overflow: hidden; }
+.wprat-hbar__fill { height: 100%; border-radius: 4px; }
+.wprat-chart-empty { display: flex; align-items: center; justify-content: center; min-height: 200px; color: var(--wprat-text-2); }
+
+@media (max-width: 782px) {
+	.wprat-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+	.wprat-stat__value { font-size: 20px; }
+}
